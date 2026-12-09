@@ -1,17 +1,19 @@
 
 import RestaurantCard from "./RestaurantCard"
 import useRestroMenu from "../utils/useRestroMenu"
+ 
 import { useEffect, useState } from "react";
 
 const Body = () => {
-    const menu = useRestroMenu()
-    console.log(menu);
+    const restaurants = useRestroMenu()
+    console.log(restaurants);
 
-    const [listOfRestaurant,setListOfRestaurant] = useState(menu)
+    const [listOfRestaurant,setListOfRestaurant] = useState(restaurants)
 
     useEffect(()=>{
-        setListOfRestaurant(menu)
+        setListOfRestaurant(restaurants)
     },[listOfRestaurant])
+
   return (
     <div className='body'>
         <div className='search-bar'>

@@ -53,7 +53,7 @@ li {
   background-color: #fefaf4;
   border-radius: 10px;
   width: 270px;
-  height: 280px;
+  height: 250px;
   box-shadow: 0 4px 6px -1px #0000001a, 0 2px 4px -1px #0000000f;
 }
 
@@ -64,5 +64,20 @@ li {
   gap: 20px;
   padding: 16px;
   display: flex;
+}
+
+.res-image {
+  border-radius: 10px;
+  width: 100%;
+  height: 150px;
+  position: relative;
+}
+
+.res-name {
+  letter-spacing: -.45px;
+  color: #02060ceb;
+  width: 100%;
+  font-size: 18px;
+  line-height: 22px;
 }
 /*# sourceMappingURL=Foodie-App.aa436662.css.map */

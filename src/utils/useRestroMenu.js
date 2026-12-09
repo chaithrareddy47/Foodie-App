@@ -5,7 +5,7 @@ const useRestroMenu = () => {
     const [allRestaurants,setAllRestaurants] = useState([])
 
   useEffect(()=>{
-    const fetchRestroData=async()=>{
+    const fetchRestroData = async()=>{
         const data = await fetch('https://namastedev.com/api/v1/listRestaurants')
 
         const response =  await data.json()
