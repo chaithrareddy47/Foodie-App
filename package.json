@@ -13,6 +13,11 @@
   "devDependencies": {
     "parcel": "^2.16.4"
   },
+
+"@parcel/resolver-default": {
+  "packageExports": true
+},
+
   "dependencies": {
     "@reduxjs/toolkit": "^2.16.0",
     "@tailwindcss/postcss": "^4.3.5",
@@ -20,6 +25,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-redux": "^9.3.1",
+    "react-router": "^7.18.7",
     "react-router-dom": "^7.18.7",
     "tailwindcss": "^4.3.5"
   }

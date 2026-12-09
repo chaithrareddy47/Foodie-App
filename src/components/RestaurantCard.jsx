@@ -1,26 +1,20 @@
-import { CDN_URL } from "../utils/data";
-import { Star } from "lucide-react";
+import React from 'react'
+import { CDN_URL } from '../utils/data';
 
-const RestaurantCard = ({resObj}) => {
-
-    const {name,cloudinaryImageId,locality,avgRating} = resObj.info;
-   
-    
+const RestaurantCard = ({resData}) => {
+  const {name,cloudinaryImageId,cuisines,avgRating} = resData.info;
+  const {slaString} = resData.info.sla;
   return (
-    <div className="res-card">
-        <div>
-          <img src={`${CDN_URL}${cloudinaryImageId}`}
-        alt={name}
-        className="res-image"
-        />
-        <p>
-          <Star />
-          {avgRating}</p>
-        </div>
-        <div className="res-desc">
-          <h1 className="res-name">{name}</h1>
-      <p>{locality}</p>
-        </div>
+    <div className='res-container'>
+      <div>
+        <img src={`${CDN_URL}${cloudinaryImageId}`}
+      className='res-img'/>
+      </div>
+      <div>
+        <p>{name}</p>
+        <p>{avgRating}  - <span>{slaString}</span></p>
+        <p>{cuisines.join(", ")}</p>
+      </div>
       
     </div>
   )

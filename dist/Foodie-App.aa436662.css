@@ -5,6 +5,7 @@
 }
 
 li {
+  cursor: pointer;
   list-style: none;
 }
 
@@ -21,63 +22,39 @@ li {
   display: flex;
 }
 
-.body {
+.res-body {
   background-color: #fef0e3;
   width: 100%;
   min-height: 100vh;
   padding: 10px;
 }
 
-.input {
-  position: relative;
-}
-
-.search {
-  align-items: center;
-  display: flex;
-}
-
-.arrow {
-  position: absolute;
-  left: 25%;
-}
-
-.search-bar {
+.res-search {
   justify-content: center;
   align-items: center;
-  gap: 20px;
+  gap: 30px;
   display: flex;
 }
 
-.res-card {
-  background-color: #fefaf4;
+.res-container {
+  background-color: #fef9f3;
   border-radius: 10px;
   width: 270px;
   height: 250px;
-  box-shadow: 0 4px 6px -1px #0000001a, 0 2px 4px -1px #0000000f;
 }
 
-.res-card-compo {
+.res-card {
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   gap: 20px;
-  padding: 16px;
+  padding: 20px;
   display: flex;
 }
 
-.res-image {
+.res-img {
   border-radius: 10px;
   width: 100%;
   height: 150px;
-  position: relative;
-}
-
-.res-name {
-  letter-spacing: -.45px;
-  color: #02060ceb;
-  width: 100%;
-  font-size: 18px;
-  line-height: 22px;
 }
 /*# sourceMappingURL=Foodie-App.aa436662.css.map */
